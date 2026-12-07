@@ -1,0 +1,20 @@
+,,,,,,,
+,Hardware Bill of Materials (BOM),,,,,,
+,Component Inventory & Cost Breakdown,,,,,,
+,,,,,,,
+,Serial No.,Components,Buy Link,Price in INR,Price in USD,,Summary Scorecard
+,1,Arduino UNO Q,click here,"₹6,549",$70.63,,
+,2,3.5 inch Touch Display ,click here,"₹1,249",$13.47,,
+,3,2D LiDar 360 ,click here,"₹7,189",$77.53,,
+,4,Camera Image Sensor Module,click here,₹159,$1.71,,HIGHEST COST COMPONENT
+,5,Motor Driver BTS,click here,₹558,$6.02,,"2D LiDar 360   •  ₹7,189"
+,6,Audio Decoder Module,click here,₹129,$1.39,,
+,7,Microphone Module,click here,₹118,$1.27,,
+,8,Servo Motor ,click here,₹290,$3.13,,
+,9,Servo Motor ,click here,₹300,$3.24,,
+,10,"eSUN orange PETG, 1.75mm",click here,"₹1,058",$11.41,,
+,11,Black PETG filament,click here,"₹1,190",$12.83,,
+,12,M3 x 12mm SS304 Allen Countersunk Socket Screws,click here,₹24,$0.26,,
+,13,M4 x 8mm SS304 Allen Socket Head Screw,click here,₹40,$0.43,,
+,14,White Filament,click here,₹668,$7.20,,
+,,TOTAL PRICE,,"₹19,521",$210.52,,

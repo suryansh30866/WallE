@@ -2,6 +2,16 @@
 
 WALL-E is a robot we’re building to move around, sense its surroundings, and interact with people in a more expressive way. Its design takes inspiration from the WALL-E film. The project is a work in progress, and we’re adding and refining its features as we go.
 
+<img width="1080" height="720" alt="{AD033E16-05F9-4202-9009-17E914F6E888}" src="https://github.com/user-attachments/assets/34ac1108-7a6f-4a4a-ab0d-7feb27e892c7" />
+
+<img width="1080" height="719" alt="{13F53F7E-D268-4D90-A9F6-6B937521895A}" src="https://github.com/user-attachments/assets/99419cdf-1541-4b83-8fb6-cbb053376b6f" />
+
+<img width="1080" height="720" alt="{42974914-C8C6-4BD0-9161-67F94780F169}" src="https://github.com/user-attachments/assets/01303b17-054e-4d64-b028-7d4f24a522cb" />
+
+<img width="1080" height="720" alt="{A3F09CD5-D716-495D-8826-442C3D0E48EA}" src="https://github.com/user-attachments/assets/d1814ed7-d215-47b8-bd5d-d77828191887" />
+
+
+
 ## The robot
 
 - **Movement:** Motors drive the robot, with BTS/IBT motor drivers handling motor control.
